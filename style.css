@@ -694,6 +694,7 @@ body.no-hero::after {
   .menu-toggle {
     display: block;
     order: 3;
+    
   }
   .hero h1 {
     font-size: 2rem;
