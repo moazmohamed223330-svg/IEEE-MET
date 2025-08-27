@@ -15,9 +15,7 @@
         <img src="../../img/logo-2.png" alt="IEEE Logo" />
       </div>
 
-
       <div class="menu-toggle" id="menu-toggle">☰</div>
-
 
       <ul class="nav-links">
         <li><a href="../../index.html">Home</a></li>
@@ -29,182 +27,176 @@
     </nav>
   </header>
 
-  <div class="form-container">
-    <ul class="progressbar">
+  <div class="form-wrapper">
+    <!-- Progress Bar عمودي -->
+    <ul class="progressbar-vertical">
       <li class="active">Step 1</li>
       <li>Step 2</li>
       <li>Step 3</li>
     </ul>
 
-    <form id="">
-      <!-- Step 1 -->
-      <div class="form-step active">
-        <h3>Personal Info:</h3>
+    <!-- الفورم -->
+    <div class="form-container">
+      <form id="multiStepForm">
+        <!-- Step 1 -->
+        <div class="form-step active">
+          <h3>Personal Info:</h3>
 
-        <label for="name">Name</label><br>
-        <input type="text" name="name" placeholder="Name" required><br><br>
+          <label for="name">Name</label><br>
+          <input type="text" name="name" placeholder="Name" required><br><br>
 
-        <label for="email">Email</label><br>
-        <input type="email" name="email" placeholder="Email" required><br><br>
+          <label for="email">Email</label><br>
+          <input type="email" name="email" placeholder="Email" required><br><br>
 
-        <label for="phone">Phone number</label><br>
-        <input type="text" name="phone" placeholder="Phone number" required><br><br>
+          <label for="phone">Phone number</label><br>
+          <input type="text" name="phone" placeholder="Phone number" required><br><br>
 
-        <label for="national-ID">National ID</label><br>
-        <input type="text" name="narional-ID" placeholder="Narional ID" required><br><br>
+          <label for="national-ID">National ID</label><br>
+          <input type="text" name="national-ID" placeholder="National ID" required><br><br>
 
-        <label for="univ">University</label><br>
-        <input type="text" name="univ" placeholder="University" required><br><br>
+          <label for="univ">University</label><br>
+          <input type="text" name="univ" placeholder="University" required><br><br>
 
-        <label for="faculity">Faculity</label><br>
-        <input type="text" name="faculity" placeholder="Faculity" required><br><br>
+          <label for="faculity">Faculty</label><br>
+          <input type="text" name="Faculty" placeholder="Faculty" required><br><br>
 
-        <label for="academic-year"> Academic year</label>
+          <label for="academic-year"> Academic year</label>
+          <p>Choose your academic year </p>
 
-        <p>Choose your academic year </p>
-
-        <select id="academic-year" name="academic-year" required>
-          <option value="preparatory">preparatory</option>
-          <option value="first"> First year</option>
-          <option value="second">Second year </option>
-          <option value="third"> Third year</option>
-          <option value="fourth">Fourth year </option>
-        </select>
-
-      </div>
-      <!-- Step 2 -->
-      <div class="form-step">
-        <h3>General Questions</h3>
-
-        <label for="Message">Why do you want to join us?</label>
-        <textarea name="Message" id=""></textarea>
-
-        <label for="Message">Did you join any student activity before? If yes, tell us about your experience</label>
-        <textarea name="Message" id=""></textarea>
-
-        <label for="Message">Mention any Soft skills you have</label>
-        <textarea name="Message" id=""></textarea>
-
-        <label for="Message">Do you prefer working in a team or individually?</label>
-        <textarea name="Message" id=""></textarea>
-
-
-      </div>
-      <!-- Step 3 -->
-      <div class="form-step">
-
-        <h3>Personality Definition</h3>
-
-        <!-- Question 1 -->
-        <div class="q1">
-          <p>1. I'm cautious about my behavior when I meet others</p>
-          <input type="radio" id="q1N" name="q1" value="Never">
-          <label for="q1N">Never</label><br>
-
-          <input type="radio" id="q1S" name="q1" value="Sometimes">
-          <label for="q1S">Sometimes</label>
-
-          <input type="radio" id="q1A" name="q1" value="Always">
-          <label for="q1A">Always</label>
+          <select id="academic-year" name="academic-year" required>
+            <option value="preparatory">preparatory</option>
+            <option value="first"> First year</option>
+            <option value="second">Second year </option>
+            <option value="third"> Third year</option>
+            <option value="fourth">Fourth year </option>
+          </select>
         </div>
-        <hr>
 
-        <!-- Question 2 -->
-        <div class="q2">
-          <p>2. I'm aware of my own emotions and can manage them well</p>
-          <input type="radio" id="q2N" name="q2" value="Never">
-          <label for="q2N">Never</label><br>
+        <!-- Step 2 -->
+        <div class="form-step">
+          <h3>General Questions</h3>
 
-          <input type="radio" id="q2S" name="q2" value="Sometimes">
-          <label for="q2S">Sometimes</label>
+          <label>Why do you want to join us?</label>
+          <textarea></textarea>
 
-          <input type="radio" id="q2A" name="q2" value="Always">
-          <label for="q2A">Always</label>
+          <label>Did you join any student activity before? If yes, tell us about your experience</label>
+          <textarea></textarea>
+
+          <label>Mention any Soft skills you have</label>
+          <textarea></textarea>
+
+          <label>Do you prefer working in a team or individually?</label>
+          <textarea></textarea>
         </div>
-        <hr>
 
-        <!-- Question 3 -->
-        <div class="q3">
-          <p>3. I can assess the need of particular situations and make changes according to it</p>
-          <input type="radio" id="q3N" name="q3" value="Never">
-          <label for="q3N">Never</label><br>
+        <!-- Step 3 -->
+        <div class="form-step">
+          <h3>Personality Definition</h3>
+          <!-- Question 1 -->
+          <div class="q1">
+            <p>1. I'm cautious about my behavior when I meet others</p> 
 
-          <input type="radio" id="q3S" name="q3" value="Sometimes">
-          <label for="q3S">Sometimes</label>
-
-          <input type="radio" id="q3A" name="q3" value="Always">
-          <label for="q3A">Always</label>
-        </div>
-        <hr>
-
-        <!-- Question 4 -->
-        <div class="q4">
-          <p>4. I can work on assessing the effective solution to a problem</p>
-          <input type="radio" id="q4N" name="q4" value="Never">
-          <label for="q4N">Never</label><br>
-
-          <input type="radio" id="q4S" name="q4" value="Sometimes">
-          <label for="q4S">Sometimes</label>
-
-          <input type="radio" id="q4A" name="q4" value="Always">
-          <label for="q4A">Always</label>
-        </div>
-        <hr>
-
-        <!-- Question 5 -->
-        <div class="q5">
-          <p>5. I think in a step-by-step process what needs to be done in stressful situations</p>
-          <input type="radio" id="q5N" name="q5" value="Never">
-          <label for="q5N">Never</label><br>
-
-          <input type="radio" id="q5S" name="q5" value="Sometimes">
-          <label for="q5S">Sometimes</label>
-
-          <input type="radio" id="q5A" name="q5" value="Always">
-          <label for="q5A">Always</label>
-        </div>
-        <hr>
-
-        <!-- Question 6 -->
-        <div class="q6">
-          <p>6. I'm able to check and assess the time taken for a task</p>
-          <input type="radio" id="q6N" name="q6" value="Never">
-          <label for="q6N">Never</label><br>
-
-          <input type="radio" id="q6S" name="q6" value="Sometimes">
-          <label for="q6S">Sometimes</label>
-
-          <input type="radio" id="q6A" name="q6" value="Always">
-          <label for="q6A">Always</label>
-        </div>
-        <hr>
-
-        <!-- Question 7 -->
-        <div class="q7">
-          <p>7. I'm able to present my ideas and opinions in a clear and convincing manner</p>
-          <input type="radio" id="q7N" name="q7" value="Never">
-          <label for="q7N">Never</label><br>
-
-          <input type="radio" id="q7S" name="q7" value="Sometimes">
-          <label for="q7S">Sometimes</label>
-
-          <input type="radio" id="q7A" name="q7" value="Always">
+            <input type="radio" id="q1N" name="q1"value="Never"> 
+            <label for="q1N">Never</label>
+            
+            <input type="radio" id="q1S" name="q1" value="Sometimes">
+            <label for="q1S">Sometimes</label>
+            
+            <input type="radio" id="q1A" name="q1" value="Always">
+            <label for="q1A">Always</label>
+          </div>
+          <hr> <!-- Question 2 -->
+          <div class="q2">
+            <p>2. I'm aware of my own emotions and can manage them well</p>
+              
+            <input type="radio" id="q2N" name="q2"value="Never">
+            <label for="q2N">Never</label>
+            
+            <input type="radio" id="q2S" name="q2" value="Sometimes">
+            <label for="q2S">Sometimes</label> 
+            
+            <input type="radio" id="q2A" name="q2" value="Always"> 
+            <label for="q2A">Always</label>
+          </div>
+          <hr> <!-- Question 3 -->
+          <div class="q3">
+            <p>3. I can assess the need of particular situations and make changes according to it</p> 
+            
+            <input type="radio" id="q3N" name="q3" value="Never"> 
+            <label for="q3N">Never</label>
+            
+            <input type="radio" id="q3S" name="q3" value="Sometimes">
+            <label for="q3S">Sometimes</label> 
+            
+            <input type="radio" id="q3A" name="q3" value="Always"> 
+            <label for="q3A">Always</label>
+          </div>
+          <hr> <!-- Question 4 -->
+          <div class="q4">
+            <p>4. I can work on assessing the effective solution to a problem</p>
+            
+            <input type="radio" id="q4N" name="q4" value="Never"> 
+            <label for="q4N">Never</label> 
+            
+            <input type="radio" id="q4S" name="q4" value="Sometimes"> 
+            <label for="q4S">Sometimes</label>
+            
+            <input type="radio" id="q4A" name="q4" value="Always"> 
+            <label for="q4A">Always</label>
+          </div>
+          <hr> <!-- Question 5 -->
+          <div class="q5">
+            <p>5. I think in a step-by-step process what needs to be done in stressful situations</p> 
+            
+            <input type="radio" id="q5N" name="q5" value="Never"> 
+            <label for="q5N">Never</label> 
+            
+            <input type="radio" id="q5S" name="q5" value="Sometimes"> 
+            <label for="q5S">Sometimes</label> 
+            
+            <input type="radio" id="q5A" name="q5" value="Always"> 
+            <label for="q5A">Always</label>
+          </div>
+          <hr> <!-- Question 6 -->
+          <div class="q6">
+            <p>6. I'm able to check and assess the time taken for a task</p> 
+            
+            <input type="radio" id="q6N" name="q6" value="Never"> 
+            <label for="q6N">Never</label> 
+            
+            <input type="radio" id="q6S" name="q6" value="Sometimes"> 
+            <label for="q6S">Sometimes</label> 
+            
+            <input type="radio" id="q6A" name="q6" value="Always"> 
+            <label for="q6A">Always</label>
+          </div>
+          <hr> <!-- Question 7 -->
+          <div class="q7">
+          <p>7. I'm able to present my ideas and opinions in a clear and convincing manner</p> 
+          
+          <input type="radio" id="q7N" name="q7" value="Never"> 
+          <label for="q7N">Never</label> 
+          
+          <input type="radio" id="q7S" name="q7" value="Sometimes"> 
+          <label for="q7S">Sometimes</label> 
+          
+          <input type="radio" id="q7A" name="q7" value="Always"> 
           <label for="q7A">Always</label>
+          </div>
+
         </div>
-
-      </div>
-
-
-      <!-- Buttons -->
-      <div class="btns">
-        <button type="button" id="prevBtn" disabled>Previous</button>
-        <button type="button" id="nextBtn">Next</button>
-      </div>
-    </form>
+        <!-- Buttons -->
+        <div class="btns">
+          <button type="button" id="prevBtn" disabled>Previous</button>
+          <button type="button" id="nextBtn">Next</button>
+        </div>
+      </form>
+    </div>
   </div>
+
   <script>
     const steps = document.querySelectorAll(".form-step");
-    const progressSteps = document.querySelectorAll(".progressbar li");
+    const progressSteps = document.querySelectorAll(".progressbar-vertical li");
     let currentStep = 0;
 
     const prevBtn = document.getElementById("prevBtn");
@@ -234,6 +226,8 @@
         showStep(currentStep);
       }
     });
+
+    // Navbar toggle
     const header = document.querySelector("header");
     const toggle = document.getElementById("menu-toggle");
     const navLinks = document.querySelector(".nav-links");
@@ -249,9 +243,7 @@
     toggle.addEventListener("click", () => {
       navLinks.classList.toggle("show");
     });
-
   </script>
-
 </body>
 
 </html>
